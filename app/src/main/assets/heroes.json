@@ -1,0 +1,314 @@
+{
+  "districts": [
+    { "id": "belagavi", "name": "Belagavi", "nameKn": "ಬೆಳಗಾವಿ", "emoji": "⚔️" },
+    { "id": "chitradurga", "name": "Chitradurga", "nameKn": "ಚಿತ್ರದುರ್ಗ", "emoji": "🪨" },
+    { "id": "mysuru", "name": "Mysuru", "nameKn": "ಮೈಸೂರು", "emoji": "🏰" },
+    { "id": "dharwad", "name": "Dharwad", "nameKn": "ಧಾರವಾಡ", "emoji": "🎶" },
+    { "id": "raichur", "name": "Raichur", "nameKn": "ರಾಯಚೂರು", "emoji": "🌾" },
+    { "id": "dakshina_kannada", "name": "Dakshina Kannada", "nameKn": "ದಕ್ಷಿಣ ಕನ್ನಡ", "emoji": "🌊" },
+    { "id": "hassan", "name": "Hassan", "nameKn": "ಹಾಸನ", "emoji": "🏛️" },
+    { "id": "tumakuru", "name": "Tumakuru", "nameKn": "ತುಮಕೂರು", "emoji": "🌿" }
+  ],
+  "heroes": [
+    {
+      "id": "kittur_chennamma",
+      "districtId": "belagavi",
+      "name": "Kittur Chennamma",
+      "nameKn": "ಕಿತ್ತೂರು ಚೆನ್ನಮ್ಮ",
+      "tagline": "The Queen Who Never Surrendered",
+      "taglineKn": "ಎಂದಿಗೂ ಶರಣಾಗದ ರಾಣಿ",
+      "imageRes": "hero_chennamma",
+      "story": [
+        {
+          "pageNumber": 1,
+          "textEn": "Long ago, in the beautiful kingdom of Kittur near Belagavi, there lived a brave and wise queen named Chennamma. She ruled her people with great love and justice.",
+          "textKn": "ಬೆಳಗಾವಿ ಬಳಿಯ ಸುಂದರ ಕಿತ್ತೂರು ರಾಜ್ಯದಲ್ಲಿ, ಚೆನ್ನಮ್ಮ ಎಂಬ ಧೈರ್ಯಶಾಲಿ ಮತ್ತು ಬುದ್ಧಿವಂತ ರಾಣಿಯೊಬ್ಬರು ವಾಸಿಸುತ್ತಿದ್ದರು. ಅವರು ತಮ್ಮ ಜನರನ್ನು ಪ್ರೀತಿ ಮತ್ತು ನ್ಯಾಯದಿಂದ ಆಳಿದರು."
+        },
+        {
+          "pageNumber": 2,
+          "textEn": "When the British East India Company tried to take over her kingdom using the 'Doctrine of Lapse', Chennamma refused. She said, 'Kittur belongs to its people, not to any foreign power!'",
+          "textKn": "ಬ್ರಿಟಿಷ್ ಈಸ್ಟ್ ಇಂಡಿಯಾ ಕಂಪನಿ ತನ್ನ ರಾಜ್ಯವನ್ನು ವಶಪಡಿಸಿಕೊಳ್ಳಲು ಪ್ರಯತ್ನಿಸಿದಾಗ, ಚೆನ್ನಮ್ಮ ನಿರಾಕರಿಸಿದರು. 'ಕಿತ್ತೂರು ಇಲ್ಲಿಯ ಜನರಿಗೆ ಸೇರಿದ್ದು, ಯಾವ ವಿದೇಶಿ ಶಕ್ತಿಗೂ ಅಲ್ಲ!' ಎಂದು ಅವರು ಘೋಷಿಸಿದರು."
+        },
+        {
+          "pageNumber": 3,
+          "textEn": "In 1824, Chennamma led her soldiers into battle against the British army. Her soldiers fought bravely, and even two British officers were captured! She showed that no one could bully her kingdom.",
+          "textKn": "1824ರಲ್ಲಿ, ಚೆನ್ನಮ್ಮ ತಮ್ಮ ಸೈನಿಕರನ್ನು ಬ್ರಿಟಿಷ್ ಸೇನೆಯ ವಿರುದ್ಧ ಯುದ್ಧಕ್ಕೆ ಕರೆದೊಯ್ದರು. ಅವರ ಸೈನಿಕರು ಧೈರ್ಯದಿಂದ ಹೋರಾಡಿದರು ಮತ್ತು ಎರಡು ಬ್ರಿಟಿಷ್ ಅಧಿಕಾರಿಗಳನ್ನೂ ಬಂಧಿಸಿದರು!"
+        },
+        {
+          "pageNumber": 4,
+          "textEn": "Though she was eventually captured and imprisoned in Bailhongal Fort, her spirit never broke. She inspired many freedom fighters who came after her. She is remembered as the first queen to resist British rule in India.",
+          "textKn": "ಅವರನ್ನು ಅಂತಿಮವಾಗಿ ಬಂಧಿಸಿ ಬೈಲಹೊಂಗಲ ಕೋಟೆಯಲ್ಲಿ ಇಡಲಾಯಿತಾದರೂ, ಅವರ ಮನೋಬಲ ಎಂದಿಗೂ ಮುರಿಯಲಿಲ್ಲ. ಭಾರತದಲ್ಲಿ ಬ್ರಿಟಿಷ್ ಆಳ್ವಿಕೆಯನ್ನು ವಿರೋಧಿಸಿದ ಮೊದಲ ರಾಣಿ ಎಂದು ಅವರನ್ನು ನೆನಪಿಸಿಕೊಳ್ಳಲಾಗುತ್ತದೆ."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Which kingdom did Rani Chennamma rule?",
+          "questionKn": "ರಾಣಿ ಚೆನ್ನಮ್ಮ ಯಾವ ರಾಜ್ಯವನ್ನು ಆಳಿದರು?",
+          "options": ["Mysuru", "Kittur", "Bijapur", "Hampi"],
+          "optionsKn": ["ಮೈಸೂರು", "ಕಿತ್ತೂರು", "ಬಿಜಾಪುರ", "ಹಂಪಿ"],
+          "answerIndex": 1
+        },
+        {
+          "question": "In which year did Chennamma fight the British?",
+          "questionKn": "ಚೆನ್ನಮ್ಮ ಯಾವ ವರ್ಷ ಬ್ರಿಟಿಷರ ವಿರುದ್ಧ ಹೋರಾಡಿದರು?",
+          "options": ["1857", "1824", "1900", "1780"],
+          "optionsKn": ["1857", "1824", "1900", "1780"],
+          "answerIndex": 1
+        },
+        {
+          "question": "Where was Chennamma imprisoned?",
+          "questionKn": "ಚೆನ್ನಮ್ಮರನ್ನು ಎಲ್ಲಿ ಬಂಧಿಸಲಾಯಿತು?",
+          "options": ["Bangalore Fort", "Chitradurga Fort", "Bailhongal Fort", "Bidar Fort"],
+          "optionsKn": ["ಬೆಂಗಳೂರು ಕೋಟೆ", "ಚಿತ್ರದುರ್ಗ ಕೋಟೆ", "ಬೈಲಹೊಂಗಲ ಕೋಟೆ", "ಬೀದರ್ ಕೋಟೆ"],
+          "answerIndex": 2
+        }
+      ],
+      "badge": {
+        "id": "kittur_shield",
+        "name": "Kittur Shield",
+        "nameKn": "ಕಿತ್ತೂರು ಗುರಾಣಿ",
+        "emoji": "🛡️"
+      }
+    },
+    {
+      "id": "sangolli_rayanna",
+      "districtId": "belagavi",
+      "name": "Sangolli Rayanna",
+      "nameKn": "ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ",
+      "tagline": "The Fearless Commander of Kittur",
+      "taglineKn": "ಕಿತ್ತೂರಿನ ನಿರ್ಭೀತ ಸೇನಾಧಿಪತಿ",
+      "imageRes": "hero_rayanna",
+      "story": [
+        {
+          "pageNumber": 1,
+          "textEn": "Sangolli Rayanna was a brave soldier from a small village called Sangolli in Belagavi district. Even as a child, he was fearless and loved his land deeply.",
+          "textKn": "ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ ಬೆಳಗಾವಿ ಜಿಲ್ಲೆಯ ಸಂಗೊಳ್ಳಿ ಎಂಬ ಚಿಕ್ಕ ಹಳ್ಳಿಯಿಂದ ಬಂದ ಧೈರ್ಯಶಾಲಿ ಸೈನಿಕ. ಬಾಲ್ಯದಿಂದಲೇ ಅವರು ನಿರ್ಭೀತರಾಗಿದ್ದರು ಮತ್ತು ತಮ್ಮ ಭೂಮಿಯನ್ನು ಅಪಾರವಾಗಿ ಪ್ರೀತಿಸುತ್ತಿದ್ದರು."
+        },
+        {
+          "pageNumber": 2,
+          "textEn": "He became the Commander-in-Chief of Rani Chennamma's army. When the British attacked Kittur, Rayanna fought at the front lines, inspiring every soldier around him.",
+          "textKn": "ಅವರು ರಾಣಿ ಚೆನ್ನಮ್ಮ ಅವರ ಸೇನೆಯ ಸರ್ವಸೇನಾಧ್ಯಕ್ಷರಾದರು. ಬ್ರಿಟಿಷರು ಕಿತ್ತೂರಿನ ಮೇಲೆ ದಾಳಿ ಮಾಡಿದಾಗ, ರಾಯಣ್ಣ ಮುಂಚೂಣಿಯಲ್ಲಿ ಹೋರಾಡಿ ಪ್ರತಿಯೊಬ್ಬ ಸೈನಿಕನನ್ನೂ ಪ್ರೇರೇಪಿಸಿದರು."
+        },
+        {
+          "pageNumber": 3,
+          "textEn": "Even after Kittur fell, Rayanna did not give up. He used guerrilla tactics — hiding in forests, striking the British supply lines, and freeing villages from their control. He became a symbol of resistance.",
+          "textKn": "ಕಿತ್ತೂರು ಪತನವಾದ ನಂತರವೂ ರಾಯಣ್ಣ ಬಿಟ್ಟುಕೊಡಲಿಲ್ಲ. ಅವರು ಕಾಡಿನಲ್ಲಿ ಅಡಗಿ, ಬ್ರಿಟಿಷ್ ಸರಬರಾಜು ಮಾರ್ಗಗಳ ಮೇಲೆ ದಾಳಿ ಮಾಡಿ ಹಳ್ಳಿಗಳನ್ನು ಮುಕ್ತಗೊಳಿಸಿದರು."
+        },
+        {
+          "pageNumber": 4,
+          "textEn": "Sangolli Rayanna was captured and hanged by the British in 1831. But his courage lives on forever. Today, a giant statue of him stands proudly at the Karnataka Rajyotsava grounds in Belagavi.",
+          "textKn": "ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣನನ್ನು 1831ರಲ್ಲಿ ಬ್ರಿಟಿಷರು ಬಂಧಿಸಿ ನೇಣಿಗೇರಿಸಿದರು. ಆದರೆ ಅವರ ಧೈರ್ಯ ಶಾಶ್ವತವಾಗಿ ಉಳಿದಿದೆ. ಇಂದು ಬೆಳಗಾವಿಯಲ್ಲಿ ಅವರ ದೊಡ್ಡ ಪ್ರತಿಮೆ ಎದ್ದು ನಿಂತಿದೆ."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "What role did Sangolli Rayanna hold in Kittur?",
+          "questionKn": "ಕಿತ್ತೂರಿನಲ್ಲಿ ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ ಯಾವ ಹುದ್ದೆ ಹೊಂದಿದ್ದರು?",
+          "options": ["Minister", "Commander-in-Chief", "Court Poet", "Treasurer"],
+          "optionsKn": ["ಮಂತ್ರಿ", "ಸರ್ವಸೇನಾಧ್ಯಕ್ಷ", "ಆಸ್ಥಾನ ಕವಿ", "ಖಜಾಂಚಿ"],
+          "answerIndex": 1
+        },
+        {
+          "question": "What fighting method did Rayanna use after Kittur fell?",
+          "questionKn": "ಕಿತ್ತೂರು ಪತನವಾದ ನಂತರ ರಾಯಣ್ಣ ಯಾವ ಯುದ್ಧ ತಂತ್ರ ಬಳಸಿದರು?",
+          "options": ["Sea warfare", "Guerrilla tactics", "Air attacks", "Surrender"],
+          "optionsKn": ["ಸಮುದ್ರ ಯುದ್ಧ", "ಗೆರಿಲ್ಲಾ ತಂತ್ರ", "ವಾಯು ದಾಳಿ", "ಶರಣಾಗತಿ"],
+          "answerIndex": 1
+        },
+        {
+          "question": "In which year was Sangolli Rayanna hanged?",
+          "questionKn": "ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣನನ್ನು ಯಾವ ವರ್ಷ ನೇಣಿಗೇರಿಸಲಾಯಿತು?",
+          "options": ["1824", "1857", "1831", "1820"],
+          "optionsKn": ["1824", "1857", "1831", "1820"],
+          "answerIndex": 2
+        }
+      ],
+      "badge": {
+        "id": "rayanna_sword",
+        "name": "Rayanna's Sword",
+        "nameKn": "ರಾಯಣ್ಣನ ಖಡ್ಗ",
+        "emoji": "⚔️"
+      }
+    },
+    {
+      "id": "onake_obavva",
+      "districtId": "chitradurga",
+      "name": "Onake Obavva",
+      "nameKn": "ಒನಕೆ ಒಬ್ಬವ್ವ",
+      "tagline": "The Woman Who Defended a Fort with a Pestle",
+      "taglineKn": "ಒನಕೆಯಿಂದ ಕೋಟೆ ರಕ್ಷಿಸಿದ ವೀರ ಮಹಿಳೆ",
+      "imageRes": "hero_obavva",
+      "story": [
+        {
+          "pageNumber": 1,
+          "textEn": "In the 18th century, the mighty fort of Chitradurga was guarded by the brave Palegar chief Madakari Nayaka. His soldiers kept watch day and night.",
+          "textKn": "18ನೇ ಶತಮಾನದಲ್ಲಿ, ಚಿತ್ರದುರ್ಗದ ಬಲಿಷ್ಠ ಕೋಟೆಯನ್ನು ಧೈರ್ಯಶಾಲಿ ಪಾಳೆಯಗಾರ ಮದಕರಿ ನಾಯಕ ರಕ್ಷಿಸುತ್ತಿದ್ದರು. ಅವರ ಸೈನಿಕರು ರಾತ್ರಿ ಹಗಲು ಕಾವಲು ಕಾಯುತ್ತಿದ್ದರು."
+        },
+        {
+          "pageNumber": 2,
+          "textEn": "One day, Hyder Ali's army was trying to sneak into the fort through a secret, narrow crack in the wall. One by one, enemy soldiers began slipping inside. No guard was nearby!",
+          "textKn": "ಒಂದು ದಿನ, ಹೈದರ್ ಅಲಿಯ ಸೇನೆ ಕೋಟೆಯ ಗೋಡೆಯಲ್ಲಿನ ರಹಸ್ಯ ಬಿರುಕಿನ ಮೂಲಕ ಒಳನುಸುಳಲು ಪ್ರಯತ್ನಿಸುತ್ತಿತ್ತು. ಒಂದೊಂದಾಗಿ ಶತ್ರು ಸೈನಿಕರು ಒಳಗೆ ನುಸುಳಲು ಆರಂಭಿಸಿದರು. ಹತ್ತಿರದಲ್ಲಿ ಯಾವ ಕಾವಲುಗಾರನೂ ಇರಲಿಲ್ಲ!"
+        },
+        {
+          "pageNumber": 3,
+          "textEn": "Obavva, the wife of a fort guard, was fetching water nearby. She spotted the enemy soldiers crawling through the crack. Without any weapon, she grabbed the only thing she had — her Onake (a heavy pestle used for pounding grain)!",
+          "textKn": "ಕೋಟೆ ಕಾವಲುಗಾರನ ಪತ್ನಿ ಒಬ್ಬವ್ವ ಹತ್ತಿರದಲ್ಲಿ ನೀರು ತರಲು ಹೋಗಿದ್ದಳು. ಅವಳು ಬಿರುಕಿನ ಮೂಲಕ ತೆವಳಿ ಬರುತ್ತಿದ್ದ ಶತ್ರು ಸೈನಿಕರನ್ನು ನೋಡಿದಳು. ಯಾವ ಆಯುಧವೂ ಇಲ್ಲದೆ, ಅವಳು ತನ್ನ ಬಳಿ ಇದ್ದ ಒಂದೇ ವಸ್ತುವನ್ನು ತೆಗೆದಳು — ತನ್ನ ಒನಕೆ!"
+        },
+        {
+          "pageNumber": 4,
+          "textEn": "Alone and brave, Obavva stood at the crack and struck down every enemy soldier who tried to enter — one by one! She fought until the guards were alerted and the fort was saved. Her bravery is celebrated even today in Karnataka.",
+          "textKn": "ಒಬ್ಬಂಟಿಯಾಗಿ ಮತ್ತು ಧೈರ್ಯದಿಂದ, ಒಬ್ಬವ್ವ ಬಿರುಕಿನ ಬಳಿ ನಿಂತು ಒಳಗೆ ಬರಲು ಪ್ರಯತ್ನಿಸಿದ ಪ್ರತಿ ಶತ್ರು ಸೈನಿಕನನ್ನೂ ಒಂದೊಂದಾಗಿ ಹೊಡೆದುರುಳಿಸಿದಳು! ಕಾವಲುಗಾರರು ಎಚ್ಚೆತ್ತು ಕೋಟೆ ರಕ್ಷಿಸುವವರೆಗೆ ಹೋರಾಡಿದಳು."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "What weapon did Onake Obavva use to fight the enemies?",
+          "questionKn": "ಒನಕೆ ಒಬ್ಬವ್ವ ಶತ್ರುಗಳ ವಿರುದ್ಧ ಯಾವ ಆಯುಧ ಬಳಸಿದರು?",
+          "options": ["Sword", "Bow and Arrow", "Pestle (Onake)", "Spear"],
+          "optionsKn": ["ಕತ್ತಿ", "ಬಿಲ್ಲು ಮತ್ತು ಬಾಣ", "ಒನಕೆ", "ಈಟಿ"],
+          "answerIndex": 2
+        },
+        {
+          "question": "Which fort did Obavva defend?",
+          "questionKn": "ಒಬ್ಬವ್ವ ಯಾವ ಕೋಟೆಯನ್ನು ರಕ್ಷಿಸಿದರು?",
+          "options": ["Bangalore Fort", "Chitradurga Fort", "Kittur Fort", "Gulbarga Fort"],
+          "optionsKn": ["ಬೆಂಗಳೂರು ಕೋಟೆ", "ಚಿತ್ರದುರ್ಗ ಕೋಟೆ", "ಕಿತ್ತೂರು ಕೋಟೆ", "ಗುಲಬರ್ಗಾ ಕೋಟೆ"],
+          "answerIndex": 1
+        },
+        {
+          "question": "Whose army was trying to sneak into the fort?",
+          "questionKn": "ಯಾರ ಸೇನೆ ಕೋಟೆಯೊಳಗೆ ನುಸುಳಲು ಪ್ರಯತ್ನಿಸುತ್ತಿತ್ತು?",
+          "options": ["British Army", "Maratha Army", "Hyder Ali's Army", "Mughal Army"],
+          "optionsKn": ["ಬ್ರಿಟಿಷ್ ಸೇನೆ", "ಮರಾಠಾ ಸೇನೆ", "ಹೈದರ್ ಅಲಿಯ ಸೇನೆ", "ಮೊಘಲ್ ಸೇನೆ"],
+          "answerIndex": 2
+        }
+      ],
+      "badge": {
+        "id": "obavva_pestle",
+        "name": "Obavva's Pestle",
+        "nameKn": "ಒಬ್ಬವ್ವನ ಒನಕೆ",
+        "emoji": "🪨"
+      }
+    },
+    {
+      "id": "tipu_sultan",
+      "districtId": "mysuru",
+      "name": "Tipu Sultan",
+      "nameKn": "ಟಿಪ್ಪು ಸುಲ್ತಾನ್",
+      "tagline": "The Tiger of Mysore",
+      "taglineKn": "ಮೈಸೂರಿನ ಹುಲಿ",
+      "imageRes": "hero_tipu",
+      "story": [
+        {
+          "pageNumber": 1,
+          "textEn": "Tipu Sultan, known as the Tiger of Mysore, was one of the most powerful rulers of 18th century India. He ruled the Kingdom of Mysore with great intelligence and bravery.",
+          "textKn": "ಮೈಸೂರಿನ ಹುಲಿ ಎಂದು ಕರೆಯಲ್ಪಡುವ ಟಿಪ್ಪು ಸುಲ್ತಾನ್, 18ನೇ ಶತಮಾನದ ಭಾರತದ ಅತ್ಯಂತ ಶಕ್ತಿಶಾಲಿ ಆಡಳಿತಗಾರರಲ್ಲಿ ಒಬ್ಬರು. ಅವರು ಮೈಸೂರು ರಾಜ್ಯವನ್ನು ಅಪಾರ ಬುದ್ಧಿಶಕ್ತಿ ಮತ್ತು ಧೈರ್ಯದಿಂದ ಆಳಿದರು."
+        },
+        {
+          "pageNumber": 2,
+          "textEn": "Tipu was a great innovator. He developed one of the world's first rocket weapons — the Mysorean rockets — which were far ahead of their time and even inspired rocket science in Europe!",
+          "textKn": "ಟಿಪ್ಪು ಒಬ್ಬ ಮಹಾನ್ ಆವಿಷ್ಕಾರಕ. ಅವರು ವಿಶ್ವದ ಮೊದಲ ರಾಕೆಟ್ ಆಯುಧಗಳಲ್ಲಿ ಒಂದಾದ ಮೈಸೂರಿಯನ್ ರಾಕೆಟ್ ಅನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸಿದರು, ಇದು ಯೂರೋಪಿನ ರಾಕೆಟ್ ವಿಜ್ಞಾನವನ್ನೂ ಪ್ರೇರೇಪಿಸಿತು!"
+        },
+        {
+          "pageNumber": 3,
+          "textEn": "He fought four wars against the British East India Company, winning many of them. His famous war cry was: 'Better to live one day as a tiger than a thousand years as a sheep!'",
+          "textKn": "ಅವರು ಬ್ರಿಟಿಷ್ ಈಸ್ಟ್ ಇಂಡಿಯಾ ಕಂಪನಿಯ ವಿರುದ್ಧ ನಾಲ್ಕು ಯುದ್ಧಗಳನ್ನು ಮಾಡಿ ಅನೇಕವನ್ನು ಗೆದ್ದರು. ಅವರ ಪ್ರಸಿದ್ಧ ನುಡಿ: 'ಕುರಿಯಾಗಿ ಸಾವಿರ ವರ್ಷ ಬದುಕುವುದಕ್ಕಿಂತ ಹುಲಿಯಾಗಿ ಒಂದು ದಿನ ಬದುಕುವುದು ಮೇಲು!'"
+        },
+        {
+          "pageNumber": 4,
+          "textEn": "In 1799, Tipu Sultan fell heroically defending his capital Srirangapatna against the British. He refused to surrender even when outnumbered. His legacy of bravery and innovation lives on in every Indian heart.",
+          "textKn": "1799ರಲ್ಲಿ, ಟಿಪ್ಪು ಸುಲ್ತಾನ್ ತಮ್ಮ ರಾಜಧಾನಿ ಶ್ರೀರಂಗಪಟ್ಟಣವನ್ನು ರಕ್ಷಿಸುತ್ತಾ ವೀರಮರಣ ಹೊಂದಿದರು. ಅಸಂಖ್ಯ ಶತ್ರುಗಳ ಮುಂದೆಯೂ ಅವರು ಶರಣಾಗಲು ನಿರಾಕರಿಸಿದರು."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "What was Tipu Sultan's famous nickname?",
+          "questionKn": "ಟಿಪ್ಪು ಸುಲ್ತಾನ್ ಅವರ ಪ್ರಸಿದ್ಧ ಅಡ್ಡಹೆಸರೇನು?",
+          "options": ["Lion of Punjab", "Tiger of Mysore", "Eagle of Deccan", "Bull of Vijayanagara"],
+          "optionsKn": ["ಪಂಜಾಬ್ ಸಿಂಹ", "ಮೈಸೂರು ಹುಲಿ", "ದಕ್ಕನ್ ಹದ್ದು", "ವಿಜಯನಗರ ಎತ್ತು"],
+          "answerIndex": 1
+        },
+        {
+          "question": "What famous weapon did Tipu Sultan invent?",
+          "questionKn": "ಟಿಪ್ಪು ಸುಲ್ತಾನ್ ಯಾವ ಪ್ರಸಿದ್ಧ ಆಯುಧ ಆವಿಷ್ಕರಿಸಿದರು?",
+          "options": ["Cannon", "Mysorean Rockets", "Gunpowder", "Catapult"],
+          "optionsKn": ["ಫಿರಂಗಿ", "ಮೈಸೂರಿಯನ್ ರಾಕೆಟ್", "ಗನ್ಪೌಡರ್", "ಕಟಪಲ್ಟ್"],
+          "answerIndex": 1
+        },
+        {
+          "question": "Where did Tipu Sultan die defending?",
+          "questionKn": "ಟಿಪ್ಪು ಸುಲ್ತಾನ್ ಎಲ್ಲಿ ರಕ್ಷಿಸುತ್ತಾ ಮರಣ ಹೊಂದಿದರು?",
+          "options": ["Mysuru Palace", "Bangalore", "Srirangapatna", "Chitradurga"],
+          "optionsKn": ["ಮೈಸೂರು ಅರಮನೆ", "ಬೆಂಗಳೂರು", "ಶ್ರೀರಂಗಪಟ್ಟಣ", "ಚಿತ್ರದುರ್ಗ"],
+          "answerIndex": 2
+        }
+      ],
+      "badge": {
+        "id": "tiger_stripe",
+        "name": "Tiger Stripe",
+        "nameKn": "ಹುಲಿಯ ಪಟ್ಟೆ",
+        "emoji": "🐯"
+      }
+    },
+    {
+      "id": "akkamahadevi",
+      "districtId": "dharwad",
+      "name": "Akka Mahadevi",
+      "nameKn": "ಅಕ್ಕ ಮಹಾದೇವಿ",
+      "tagline": "The Poet-Saint Who Sought True Freedom",
+      "taglineKn": "ನಿಜ ಸ್ವಾತಂತ್ರ್ಯ ಹುಡುಕಿದ ಕವಯಿತ್ರಿ-ಸಂತ",
+      "imageRes": "hero_mahadevi",
+      "story": [
+        {
+          "pageNumber": 1,
+          "textEn": "Akka Mahadevi was a 12th century Kannada poet-saint from Udutadi in the Shimoga district. She was one of the earliest known female saints in Karnataka and a pioneer of the Veerashaiva movement.",
+          "textKn": "ಅಕ್ಕ ಮಹಾದೇವಿ 12ನೇ ಶತಮಾನದ ಕನ್ನಡ ಕವಯಿತ್ರಿ-ಸಂತ. ಅವರು ಕರ್ನಾಟಕದ ಮೊದಲ ಮಹಿಳಾ ಸಂತರಲ್ಲಿ ಒಬ್ಬರಾಗಿದ್ದರು ಮತ್ತು ವೀರಶೈವ ಚಳವಳಿಯ ಪ್ರವರ್ತಕರು."
+        },
+        {
+          "pageNumber": 2,
+          "textEn": "She composed beautiful Vachanas (prose-poems) devoted to Lord Shiva, whom she called 'Chenna Mallikarjuna'. Her words were simple yet deeply meaningful, speaking of love, equality, and spiritual freedom.",
+          "textKn": "ಅವರು ಶಿವನಿಗೆ ಅರ್ಪಿಸಿದ ಸುಂದರ ವಚನಗಳನ್ನು ರಚಿಸಿದರು. ಅವರ ಮಾತುಗಳು ಸರಳವಾಗಿದ್ದರೂ ಆಳವಾದ ಅರ್ಥವನ್ನು ಹೊಂದಿದ್ದು, ಪ್ರೀತಿ, ಸಮಾನತೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಸ್ವಾತಂತ್ರ್ಯದ ಬಗ್ಗೆ ಮಾತನಾಡಿದವು."
+        },
+        {
+          "pageNumber": 3,
+          "textEn": "At a time when women were expected to stay silent, Akka Mahadevi spoke out boldly against injustice and the caste system. She walked freely, spreading the message that all humans are equal before God.",
+          "textKn": "ಮಹಿಳೆಯರು ಮೌನವಾಗಿರಬೇಕೆಂದು ನಿರೀಕ್ಷಿಸಲಾಗಿದ್ದ ಕಾಲದಲ್ಲಿ, ಅಕ್ಕ ಮಹಾದೇವಿ ಅನ್ಯಾಯ ಮತ್ತು ಜಾತಿ ವ್ಯವಸ್ಥೆಯ ವಿರುದ್ಧ ನಿರ್ಭೀತವಾಗಿ ಮಾತನಾಡಿದರು."
+        },
+        {
+          "pageNumber": 4,
+          "textEn": "Her 430+ Vachanas are still read and sung across Karnataka today. She is a symbol of courage, spiritual devotion, and women's independence. Her legacy is celebrated during Karnataka Rajyotsava every year.",
+          "textKn": "ಅವರ 430ಕ್ಕೂ ಹೆಚ್ಚು ವಚನಗಳನ್ನು ಇಂದಿಗೂ ಕರ್ನಾಟಕದಾದ್ಯಂತ ಓದಲಾಗುತ್ತದೆ ಮತ್ತು ಹಾಡಲಾಗುತ್ತದೆ. ಅವರು ಧೈರ್ಯ, ಆಧ್ಯಾತ್ಮಿಕ ಭಕ್ತಿ ಮತ್ತು ಮಹಿಳಾ ಸ್ವಾತಂತ್ರ್ಯದ ಸಂಕೇತ."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "What type of poems did Akka Mahadevi write?",
+          "questionKn": "ಅಕ್ಕ ಮಹಾದೇವಿ ಯಾವ ರೀತಿಯ ಕವನಗಳನ್ನು ಬರೆದರು?",
+          "options": ["Shlokas", "Vachanas", "Dohas", "Haiku"],
+          "optionsKn": ["ಶ್ಲೋಕಗಳು", "ವಚನಗಳು", "ದೋಹಾಗಳು", "ಹೈಕು"],
+          "answerIndex": 1
+        },
+        {
+          "question": "What did Akka Mahadevi call Lord Shiva?",
+          "questionKn": "ಅಕ್ಕ ಮಹಾದೇವಿ ಶಿವನನ್ನು ಏನೆಂದು ಕರೆದರು?",
+          "options": ["Veerabhadra", "Chenna Mallikarjuna", "Maheshwara", "Basavanna"],
+          "optionsKn": ["ವೀರಭದ್ರ", "ಚೆನ್ನ ಮಲ್ಲಿಕಾರ್ಜುನ", "ಮಹೇಶ್ವರ", "ಬಸವಣ್ಣ"],
+          "answerIndex": 1
+        },
+        {
+          "question": "Which century did Akka Mahadevi live in?",
+          "questionKn": "ಅಕ್ಕ ಮಹಾದೇವಿ ಯಾವ ಶತಮಾನದಲ್ಲಿ ಜೀವಿಸಿದ್ದರು?",
+          "options": ["10th century", "12th century", "15th century", "18th century"],
+          "optionsKn": ["10ನೇ ಶತಮಾನ", "12ನೇ ಶತಮಾನ", "15ನೇ ಶತಮಾನ", "18ನೇ ಶತಮಾನ"],
+          "answerIndex": 1
+        }
+      ],
+      "badge": {
+        "id": "vachana_lotus",
+        "name": "Vachana Lotus",
+        "nameKn": "ವಚನ ಕಮಲ",
+        "emoji": "🪷"
+      }
+    }
+  ]
+}

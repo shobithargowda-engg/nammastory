@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "226665602462",
+    "project_id": "namma-kathey1",
+    "storage_bucket": "namma-kathey1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:226665602462:android:52d15adc867fa200f40a8f",
+        "android_client_info": {
+          "package_name": "com.example.nammakathey1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5RTRjUus_vhnR2K2wYsgCYwtMBH_LvBU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
